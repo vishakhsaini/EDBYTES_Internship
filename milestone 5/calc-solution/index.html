@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four-Operation Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="card">
+  <h1>Calculator</h1>
+  <label>First number <input id="a" type="text" inputmode="decimal" autocomplete="off"></label>
+  <label>Second number <input id="b" type="text" inputmode="decimal" autocomplete="off"></label>
+  <div class="ops">
+    <button data-op="add">+</button>
+    <button data-op="subtract">−</button>
+    <button data-op="multiply">×</button>
+    <button data-op="divide">÷</button>
+  </div>
+  <p id="result" aria-live="polite"></p>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

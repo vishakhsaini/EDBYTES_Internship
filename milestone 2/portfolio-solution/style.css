@@ -1,0 +1,22 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;color:#1f2937;background:#f9fafb}
+.site-header{background:#1e3a8a;color:#fff;padding:2rem 1rem;text-align:center}
+.site-header h1{margin:0;font-size:2rem}
+.tagline{margin:.25rem 0 0;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:1rem}
+section{margin:2rem 0}
+h2{border-bottom:2px solid #1e3a8a;padding-bottom:.25rem}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:1rem 1.25rem;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h3{margin-top:0}
+footer{text-align:center;padding:1.5rem;color:#6b7280}
+/* Wide screens: bigger type and more breathing room */
+@media (min-width:900px){
+  .site-header h1{font-size:2.75rem}
+  main{max-width:860px;padding:2rem}
+  body{font-size:1.1rem}
+}
+/* Very narrow screens */
+@media (max-width:360px){
+  .site-header h1{font-size:1.6rem}
+  main{padding:.75rem}
+}
